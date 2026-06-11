@@ -1,0 +1,450 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Agro Forte, Futuro Sustentável | Agrinho 2026</title>
+
+    <!-- SEO -->
+    <meta name="description" content="Projeto Agrinho 2026 - Agro forte, futuro sustentável: equilíbrio entre produção e meio ambiente.">
+    <meta name="keywords" content="Agrinho 2026, sustentabilidade, agro, agricultura sustentável, tecnologia no campo, meio ambiente">
+    <meta name="author" content="Autor do Projeto">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Agro Forte, Futuro Sustentável">
+    <meta property="og:description" content="Tecnologia, sustentabilidade e produção agrícola caminhando juntas.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/images/hero.jpg">
+
+    <link rel="icon" href="assets/icons/favicon.ico">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Barra de progresso -->
+    <div id="progress-bar"></div>
+
+    <!-- Botão voltar ao topo -->
+    <button id="backToTop" aria-label="Voltar ao topo">
+        ↑
+    </button>
+
+    <!-- Notificação -->
+    <div id="notification-container"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+
+            <div class="logo">
+                🌱 Agro Sustentável
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#hero">Início</a></li>
+                <li><a href="#agro">Agro Sustentável</a></li>
+                <li><a href="#desafios">Desafios</a></li>
+                <li><a href="#tecnologias">Tecnologias</a></li>
+                <li><a href="#simulador">Simulador</a></li>
+                <li><a href="#quiz">Quiz</a></li>
+                <li><a href="#timeline">Linha do Tempo</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+
+            <button id="darkModeToggle" aria-label="Alternar tema">
+                🌙
+            </button>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section id="hero" class="hero">
+
+            <div class="hero-content">
+
+                <h1>
+                    Agro Forte,
+                    Futuro Sustentável
+                </h1>
+
+                <p>
+                    Produzir alimentos, preservar o meio ambiente
+                    e utilizar tecnologia para garantir o futuro.
+                </p>
+
+                <button class="cta-btn">
+                    Descobrir Mais
+                </button>
+
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="assets/images/hero.png"
+                    alt="Agricultura sustentável utilizando tecnologia"
+                >
+            </div>
+
+        </section>
+
+        <!-- FRASE DINÂMICA -->
+        <section class="motivational">
+            <h2 id="dynamicPhrase"></h2>
+        </section>
+
+        <!-- CONTADORES -->
+        <section class="stats">
+
+            <article class="counter-card">
+                <h3 id="counterTrees">0</h3>
+                <p>Árvores Preservadas</p>
+            </article>
+
+            <article class="counter-card">
+                <h3 id="counterEnergy">0</h3>
+                <p>Projetos com Energia Solar</p>
+            </article>
+
+            <article class="counter-card">
+                <h3 id="counterWater">0</h3>
+                <p>Litros Economizados</p>
+            </article>
+
+        </section>
+
+        <!-- AGRO SUSTENTÁVEL -->
+        <section id="agro" class="section">
+
+            <h2>O Agro Sustentável</h2>
+
+            <article>
+                <p>
+                    A agricultura sustentável busca equilibrar
+                    produtividade, tecnologia e preservação
+                    ambiental para garantir alimento às futuras
+                    gerações.
+                </p>
+            </article>
+
+        </section>
+
+        <!-- DESAFIOS -->
+        <section id="desafios" class="section">
+
+            <h2>Desafios Ambientais</h2>
+
+            <div class="cards">
+
+                <article class="card">
+                    <h3>Desmatamento</h3>
+                    <p>Reduzir impactos ambientais.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Uso da Água</h3>
+                    <p>Utilização eficiente dos recursos.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Emissões</h3>
+                    <p>Diminuição da pegada de carbono.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- TECNOLOGIAS -->
+        <section id="tecnologias" class="section">
+
+            <h2>Tecnologias do Campo</h2>
+
+            <div class="grid-tech">
+
+                <article>
+                    <h3>🚁 Drones</h3>
+                </article>
+
+                <article>
+                    <h3>📡 Sensores</h3>
+                </article>
+
+                <article>
+                    <h3>💧 Irrigação Inteligente</h3>
+                </article>
+
+                <article>
+                    <h3>☀️ Energia Solar</h3>
+                </article>
+
+                <article>
+                    <h3>🌾 Agricultura de Precisão</h3>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- SIMULADOR -->
+        <section id="simulador" class="section">
+
+            <h2>Simulador Sustentável</h2>
+
+            <div class="simulator">
+
+                <label for="trees">
+                    Árvores Plantadas
+                </label>
+
+                <input
+                    type="range"
+                    id="trees"
+                    min="0"
+                    max="1000"
+                    value="100"
+                >
+
+                <label for="solar">
+                    Uso de Energia Solar (%)
+                </label>
+
+                <input
+                    type="range"
+                    id="solar"
+                    min="0"
+                    max="100"
+                    value="50"
+                >
+
+                <label for="waste">
+                    Redução de Desperdício (%)
+                </label>
+
+                <input
+                    type="range"
+                    id="waste"
+                    min="0"
+                    max="100"
+                    value="50"
+                >
+
+                <button id="calculateBtn">
+                    Calcular Sustentabilidade
+                </button>
+
+                <div id="scoreResult"></div>
+
+            </div>
+
+        </section>
+
+        <!-- QUIZ -->
+        <section id="quiz" class="section">
+
+            <h2>Quiz Sustentável</h2>
+
+            <form id="quizForm">
+
+                <div id="quizContainer">
+                    <!-- JS -->
+                </div>
+
+                <button type="submit">
+                    Ver Resultado
+                </button>
+
+            </form>
+
+            <div id="quizResult"></div>
+
+        </section>
+
+        <!-- TIMELINE -->
+        <section id="timeline" class="section">
+
+            <h2>Linha do Tempo</h2>
+
+            <div class="timeline">
+
+                <article>
+                    <span>1950</span>
+                    <p>Mecanização agrícola.</p>
+                </article>
+
+                <article>
+                    <span>1990</span>
+                    <p>Agricultura de precisão.</p>
+                </article>
+
+                <article>
+                    <span>2020</span>
+                    <p>Expansão da energia solar.</p>
+                </article>
+
+                <article>
+                    <span>2050</span>
+                    <p>Produção sustentável integrada.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- GALERIA -->
+        <section id="galeria" class="section">
+
+            <h2>Galeria</h2>
+
+            <div class="gallery-filter">
+
+                <button data-filter="all">
+                    Todos
+                </button>
+
+                <button data-filter="natureza">
+                    Natureza
+                </button>
+
+                <button data-filter="tecnologia">
+                    Tecnologia
+                </button>
+
+                <button data-filter="energia">
+                    Energia
+                </button>
+
+            </div>
+
+            <div class="gallery-grid">
+
+                <article class="gallery-card natureza">
+                    <img src="assets/images/galeria1.png" alt="Natureza">
+                </article>
+
+                <article class="gallery-card tecnologia">
+                    <img src="assets/images/galeria2.png" alt="Drone agrícola">
+                </article>
+
+                <article class="gallery-card energia">
+                    <img src="assets/images/galeria3.png" alt="Energia solar">
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- FAQ -->
+        <section class="section faq">
+
+            <h2>Perguntas Frequentes</h2>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    O que é agricultura sustentável?
+                </button>
+
+                <div class="faq-answer">
+                    Produzir respeitando o meio ambiente.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Como a tecnologia ajuda?
+                </button>
+
+                <div class="faq-answer">
+                    Aumentando eficiência e reduzindo desperdícios.
+                </div>
+            </div>
+
+        </section>
+
+        <!-- FORMULÁRIO -->
+        <section id="contato" class="section">
+
+            <h2>Compartilhe sua Opinião</h2>
+
+            <form id="contactForm">
+
+                <label for="name">
+                    Nome
+                </label>
+
+                <input
+                    type="text"
+                    id="name"
+                    required
+                >
+
+                <label for="city">
+                    Cidade
+                </label>
+
+                <input
+                    type="text"
+                    id="city"
+                    required
+                >
+
+                <label for="opinion">
+                    Sua opinião sobre sustentabilidade
+                </label>
+
+                <textarea
+                    id="opinion"
+                    rows="5"
+                    required
+                ></textarea>
+
+                <button type="submit">
+                    Enviar
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- ASIDE -->
+    <aside class="tips">
+
+        <h3>Dica Sustentável</h3>
+
+        <p>
+            Pequenas ações diárias ajudam a preservar o planeta.
+        </p>
+
+    </aside>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <section class="credits">
+
+            <h2>Créditos</h2>
+
+            <p>Autor: Julio Cesar Siqueira Faria - Colégio Estadual Vila Alta</p>
+
+            <p>
+                Projeto desenvolvido para o
+                Concurso Agrinho 2026.
+            </p>
+
+        </section>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
+
