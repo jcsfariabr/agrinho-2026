@@ -188,7 +188,6 @@ O site foi otimizado para mecanismos de busca utilizando:
 
 # 📁 Estrutura de Pastas
 
-text
 Agrinho2026/
 │
 ├── index.html
